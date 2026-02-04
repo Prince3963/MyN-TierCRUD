@@ -1,0 +1,6 @@
+@MyN_TierCRUD_HostAddress = http://localhost:5208
+
+GET {{MyN_TierCRUD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
